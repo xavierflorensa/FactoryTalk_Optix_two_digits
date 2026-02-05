@@ -1,0 +1,11 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Variable1
+  Type: BaseDataVariableType
+  DataType: Int32
+  Value: 7
+- Name: Variable1_Display
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "0"
